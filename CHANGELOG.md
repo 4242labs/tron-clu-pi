@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.0](https://github.com/4242labs/tron-clu-pi/compare/pi-tron-clu-v0.1.1...pi-tron-clu-v0.2.0) (2026-11-30)
+
+
+### Features
+
+* **144-01 T3:** extend mergify-config ([eb96906](https://github.com/4242labs/tron-clu-pi/commit/eb96906fc67060c02bd133e61d3a3148b4880894))
+* **144-01 T3:** extend mergify-config ([af6406b](https://github.com/4242labs/tron-clu-pi/commit/af6406b53730218b384a6b21bea340bc673aee34))
+
 ## 0.1.1 (2026-08-14)
 
 Nothing in the driver changed. This release exists because npm snapshots the README at
